@@ -1,0 +1,358 @@
+/* ============================================================
+   Custom Professional Polish
+   ============================================================ */
+
+/* ---- Global transitions & box model ---- */
+*,
+*::before,
+*::after {
+  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4 {
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.caption,
+.caption-with-letter-spacing {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.75;
+}
+
+/* ---- Buttons ---- */
+.button,
+.shopify-payment-button__button {
+  transition: background-color 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease,
+              opacity 0.18s ease,
+              transform 0.15s ease,
+              box-shadow 0.2s ease;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.button:hover:not([disabled]),
+.shopify-payment-button__button:hover:not([disabled]) {
+  opacity: 0.82;
+}
+
+.button:active:not([disabled]) {
+  transform: translateY(1px);
+  opacity: 0.9;
+}
+
+/* ---- Links ---- */
+a {
+  transition: color 0.15s ease, opacity 0.15s ease;
+}
+
+/* ---- Header ---- */
+.header {
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.07);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.section-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__heading-logo-wrapper {
+  transition: width 0.3s ease;
+}
+
+/* ---- Navigation ---- */
+.header__menu-item {
+  letter-spacing: 0.06em;
+  font-weight: 500;
+  font-size: 1.35rem;
+}
+
+.header__menu-item .link:after {
+  height: 1px !important;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+/* ---- Cards ---- */
+.card-wrapper {
+  transition: transform 0.3s ease;
+}
+
+.card-wrapper:hover {
+  transform: translateY(-3px);
+}
+
+.card__media {
+  overflow: hidden;
+}
+
+.card__media img,
+.card__media .media img {
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.card-wrapper:hover .card__media img,
+.card-wrapper:hover .card__media .media img {
+  transform: scale(1.04);
+}
+
+/* ---- Product media ---- */
+.product__media img {
+  transition: opacity 0.3s ease;
+}
+
+/* ---- Price ---- */
+.price__sale .price-item--sale {
+  font-weight: 700;
+}
+
+.price__sale .price-item--regular {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+/* ---- Badges ---- */
+.badge {
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+}
+
+/* ---- Variant pills ---- */
+.product-form__input--pill label {
+  transition: background-color 0.15s ease,
+              border-color 0.15s ease,
+              color 0.15s ease;
+  font-weight: 500;
+}
+
+/* ---- Form inputs ---- */
+.field__input,
+.select__select,
+.customer .field input,
+.localization-form__select,
+.search-modal__input {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field__input:focus,
+.select__select:focus,
+.customer .field input:focus {
+  border-color: rgba(var(--color-foreground), 0.5);
+  box-shadow: 0 0 0 3px rgba(var(--color-foreground), 0.06);
+  outline: none;
+}
+
+/* ---- Focus states ---- */
+:focus-visible {
+  outline: 2px solid rgba(var(--color-foreground), 0.45);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---- Announcement bar ---- */
+.announcement-bar {
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.06);
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+}
+
+/* ---- Footer ---- */
+.footer-block__heading {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  font-weight: 600;
+  opacity: 0.55;
+  margin-bottom: 1.6rem;
+}
+
+.footer__content-bottom {
+  border-top: 1px solid rgba(var(--color-foreground), 0.08);
+}
+
+.footer__copyright {
+  font-size: 1.3rem;
+  opacity: 0.5;
+  letter-spacing: 0.04em;
+}
+
+/* ---- Dividers / separators ---- */
+hr,
+.section-separator {
+  border-color: rgba(var(--color-foreground), 0.08);
+}
+
+/* ---- Cart ---- */
+.cart-item {
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.07);
+}
+
+.totals {
+  font-size: 1.6rem;
+}
+
+/* ---- Drawer ---- */
+.drawer {
+  box-shadow: -24px 0 80px rgba(0, 0, 0, 0.12);
+}
+
+/* ---- Modal ---- */
+.modal__content {
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.14);
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(var(--color-foreground), 0.18);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--color-foreground), 0.32);
+}
+
+/* ---- Text selection ---- */
+::selection {
+  background-color: rgba(var(--color-foreground), 0.1);
+}
+
+/* ---- Section headings ---- */
+.title,
+.collection__title,
+.section__heading {
+  letter-spacing: -0.03em;
+}
+
+/* ---- Breadcrumbs ---- */
+.breadcrumbs,
+nav[aria-label="breadcrumb"] {
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  opacity: 0.65;
+}
+
+/* ---- Pagination ---- */
+.pagination__item--current {
+  font-weight: 700;
+}
+
+/* ---- Quantity ---- */
+.quantity__button {
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.quantity__button:hover {
+  opacity: 0.7;
+}
+
+/* ---- Facets / filters ---- */
+.facet-checkbox input:checked ~ span {
+  font-weight: 600;
+}
+
+.facets-horizontal .active-facets__button,
+.active-facets__button {
+  transition: opacity 0.15s ease;
+}
+
+/* ---- Images ---- */
+img,
+.media img {
+  transition: opacity 0.35s ease;
+}
+
+/* ---- Product title ---- */
+.product__title {
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* ---- Collection banner ---- */
+.collection-hero__title {
+  letter-spacing: -0.03em;
+}
+
+/* ---- Slideshow ---- */
+.slideshow__slide .banner__heading {
+  letter-spacing: -0.03em;
+}
+
+/* ---- Table of contents / rich text ---- */
+.rte {
+  line-height: 1.8;
+}
+
+.rte h1, .rte h2, .rte h3 {
+  letter-spacing: -0.02em;
+  margin-top: 2.4em;
+  margin-bottom: 0.8em;
+}
+
+/* ---- Loading spinner ---- */
+.loading__spinner {
+  opacity: 0.6;
+}
+
+/* ---- Predictive search ---- */
+.predictive-search {
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.1);
+  border-top: none;
+}
+
+.predictive-search__result-group-heading {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.5;
+}
+
+/* ---- Localization ---- */
+.localization-form__select {
+  font-size: 1.3rem;
+}
+
+/* ---- Skip link ---- */
+.skip-to-content-link:focus {
+  background: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
+  font-weight: 600;
+}
+
+/* ---- Smooth scroll ---- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---- Back-to-top / floating elements ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .animate--slide-in {
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
